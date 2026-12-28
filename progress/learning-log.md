@@ -1,0 +1,13 @@
+# Learning Log
+
+Chronological log of completed challenges, key takeaways, and real-world parallels.
+
+| Date (UTC) | Problem | Difficulty | Pattern | Key Takeaway | Solution |
+| :--- | :--- | :---: | :--- | :--- | :---: |
+| 2026-12-28 | #121 Best Time to Buy and Sell Stock | Easy | arrays | Track running lowest buy price while updating best profit in one pass; avoids O(n^2) timeout and time-traveling after peaks. | [Code](../challenges/2026/12-december/0121-best-time-to-buy-and-sell-stock.py) |
+| 2026-12-28 | #319 Bulb Switcher | Medium | math | Check constraints first (n <= 10^9 rules out simulation). Factors come in pairs except for perfect squares. | [Code](../challenges/2026/12-december/0319-bulb-switcher.py) |
+| 2026-12-28 | #347 Top K Frequent Elements | Medium | heaps | Compared Sorting O(n log n), Min-Heap O(n log k), and Bucket Sort O(n); chose Min-Heap for practical streaming/leaderboard familiarity. | [Code](../challenges/2026/12-december/0347-top-k-frequent-elements.py) |
+| 2026-12-28 | #3842 Toggle Light Bulbs | Easy | hash-maps | Reused odd/even toggle insight with a frequency dictionary (.get() and .items()). | [Code](../challenges/2026/12-december/3842-toggle-light-bulbs.py) |
+
+---
+_Auto-updated by **Antigravity Hub**._
