@@ -1,0 +1,24 @@
+# leetcode-python-practice
+
+Daily Python programming challenges, algorithm explanations, data structures, and practical coding exercises—with an emphasis on transferable software, analytics, and business-infrastructure patterns.
+
+**Progress:** 4 solved — **2** Easy | **2** Medium | **0** Hard
+
+## Solved Challenges
+
+| # | Problem | Difficulty | Pattern | Approach | Complexity | Business Parallel | Solution |
+| ---: | :--- | :---: | :--- | :--- | :--- | :--- | :---: |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | arrays | Single-Pass Min/Max Tracking | `O(n) / O(1)` | Time-series min/max tracking, margin windows, and price alerting | [Python](./challenges/2026/12-december/0121-best-time-to-buy-and-sell-stock.py) |
+| 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | math | Integer Square Root (Odd Factor Count) | `O(1) / O(1)` | Spotting scale constraints early before writing brute-force simulations | [Python](./challenges/2026/12-december/0319-bulb-switcher.py) |
+| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | heaps | Frequency Dictionary + Min-Heap (heapq) | `O(n log k) / O(n)` | Top-K leaderboards, best-selling SKUs, and streaming event ranking | [Python](./challenges/2026/12-december/0347-top-k-frequent-elements.py) |
+| 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | hash-maps | Frequency Dictionary (Odd Count Filter) | `O(n log n) / O(n)` | Active-state tracking, feature flag toggling, and paired transaction reconciliation | [Python](./challenges/2026/12-december/3842-toggle-light-bulbs.py) |
+
+## Repository Structure
+
+- `challenges/YYYY/MM-month/` — Daily accepted solutions with numbered step-by-step comments and complexity notes
+- `concepts/` — Pattern guides ([Arrays](./concepts/arrays.md), [Hash Maps & Sets](./concepts/hash-maps-and-sets.md), [Prefix Sums](./concepts/prefix-sums.md), [Difference Arrays](./concepts/difference-arrays.md), [Greedy Algorithms](./concepts/greedy-algorithms.md), [Sorting & Searching](./concepts/sorting-and-searching.md))
+- `python-fundamentals/` — Practical Python syntax references ([Lists & Tuples](./python-fundamentals/lists-and-tuples.md), [Dictionaries](./python-fundamentals/dictionaries.md), [Sets](./python-fundamentals/sets.md), [Functions & Classes](./python-fundamentals/functions-and-classes.md))
+- `progress/` — Ongoing [Learning Log](./progress/learning-log.md)
+
+---
+_Auto-synced from **Antigravity Hub** (Supabase Postgres)._
