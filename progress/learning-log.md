@@ -4,6 +4,7 @@ Chronological log of completed challenges, key takeaways, and real-world paralle
 
 | Date (UTC) | Problem | Difficulty | Pattern | Key Takeaway | Solution |
 | :--- | :--- | :---: | :--- | :--- | :---: |
+| 2026-12-30 | #2053 Kth Distinct String in an Array | Easy | Hash Map + Frequency Counting |  | [Code](../challenges/2026/12-december/2053-kth-distinct-string-in-an-array.py) |
 | 2026-12-30 | #1094 Car Pooling | Medium | Difference Arrays |  | [Code](../challenges/2026/12-december/1094-car-pooling.py) |
 | 2026-12-29 | #3530 Maximum Profit from Valid Topological Order in DAG | Hard | Dynamic Programming |  | [Code](../challenges/2026/12-december/3530-maximum-profit-from-valid-topological-order-in-dag.py) |
 | 2026-12-28 | #121 Best Time to Buy and Sell Stock | Easy | arrays | Track running lowest buy price while updating best profit in one pass; avoids O(n^2) timeout and time-traveling after peaks. | [Code](../challenges/2026/12-december/0121-best-time-to-buy-and-sell-stock.py) |
