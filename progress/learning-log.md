@@ -4,6 +4,7 @@ Chronological log of completed challenges, key takeaways, and real-world paralle
 
 | Date (UTC) | Problem | Difficulty | Pattern | Key Takeaway | Solution |
 | :--- | :--- | :---: | :--- | :--- | :---: |
+| 2026-12-31 | #2 Add Two Numbers | Medium | linked-lists | First linked-list problem. Dummy head avoids edge-case head checks; while l1 or l2 or carry handles unequal lengths and trailing carry cleanly with // 10 and % 10. | [Code](../challenges/2026/12-december/0002-add-two-numbers.py) |
 | 2026-12-31 | #1 Two Sum | Easy | hash-maps | Use enumerate(nums) for clean (index, value) loops; check needed in seen before inserting seen[num] = i so an element never pairs with itself. | [Code](../challenges/2026/12-december/0001-two-sum.py) |
 | 2026-12-31 | #1791 Find Center of Star Graph | Easy | Graph Theory |  | [Code](../challenges/2026/12-december/1791-find-center-of-star-graph.py) |
 | 2026-12-31 | #2301 Match Substring After Replacement | Hard | hash-maps | Mappings are one-way (sub -> s) with at most one replacement per character. defaultdict(set) gives O(1) lookup and break short-circuits on the first mismatch. | [Code](../challenges/2026/12-december/2301-match-substring-after-replacement.py) |
