@@ -4,6 +4,7 @@ Chronological log of completed challenges, key takeaways, and real-world paralle
 
 | Date (UTC) | Problem | Difficulty | Pattern | Key Takeaway | Solution |
 | :--- | :--- | :---: | :--- | :--- | :---: |
+| 2026-12-31 | #211 Design Add and Search Words Data Structure | Medium | tries | Direct sequel to #208. Reuses TrieNode and insert logic, adding nested recursive DFS over curr.children.values() when encountering '.' wildcard. | [Code](../challenges/2026/12-december/0211-design-add-and-search-words-data-structure.py) |
 | 2026-12-31 | #208 Implement Trie (Prefix Tree) | Medium | tries | First custom multi-class OOP design problem (TrieNode + Trie). O(L) lookup independent of total stored words; search checks curr.is_end while startsWith returns True. | [Code](../challenges/2026/12-december/0208-implement-trie-prefix-tree.py) |
 | 2026-12-30 | #56 Merge Intervals | Medium | intervals | Sort by start time so overlapping intervals sit adjacent; use max(last_end, end) to preserve nested intervals like [1,10] + [2,5]. | [Code](../challenges/2026/12-december/0056-merge-intervals.py) |
 | 2026-12-30 | #2053 Kth Distinct String in an Array | Easy | Hash Map + Frequency Counting |  | [Code](../challenges/2026/12-december/2053-kth-distinct-string-in-an-array.py) |
