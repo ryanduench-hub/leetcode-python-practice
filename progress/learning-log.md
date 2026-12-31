@@ -4,6 +4,7 @@ Chronological log of completed challenges, key takeaways, and real-world paralle
 
 | Date (UTC) | Problem | Difficulty | Pattern | Key Takeaway | Solution |
 | :--- | :--- | :---: | :--- | :--- | :---: |
+| 2026-12-31 | #1 Two Sum | Easy | hash-maps | Use enumerate(nums) for clean (index, value) loops; check needed in seen before inserting seen[num] = i so an element never pairs with itself. | [Code](../challenges/2026/12-december/0001-two-sum.py) |
 | 2026-12-31 | #1791 Find Center of Star Graph | Easy | Graph Theory |  | [Code](../challenges/2026/12-december/1791-find-center-of-star-graph.py) |
 | 2026-12-31 | #2301 Match Substring After Replacement | Hard | hash-maps | Mappings are one-way (sub -> s) with at most one replacement per character. defaultdict(set) gives O(1) lookup and break short-circuits on the first mismatch. | [Code](../challenges/2026/12-december/2301-match-substring-after-replacement.py) |
 | 2026-12-31 | #211 Design Add and Search Words Data Structure | Medium | tries | Direct sequel to #208. Reuses TrieNode and insert logic, adding nested recursive DFS over curr.children.values() when encountering '.' wildcard. | [Code](../challenges/2026/12-december/0211-design-add-and-search-words-data-structure.py) |
