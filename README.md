@@ -2,7 +2,7 @@
 
 Daily Python programming challenges, algorithm explanations, data structures, and practical coding exercises—with an emphasis on transferable software, analytics, and business-infrastructure patterns.
 
-**Progress:** 14 solved — **5** Easy | **7** Medium | **2** Hard
+**Progress:** 15 solved — **6** Easy | **7** Medium | **2** Hard
 
 ## Solved Challenges
 
@@ -14,6 +14,7 @@ Daily Python programming challenges, algorithm explanations, data structures, an
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | arrays | Single-Pass Min/Max Tracking | `O(n) / O(1)` | Time-series min/max tracking, margin windows, and price alerting | [Python](./challenges/2026/12-december/0121-best-time-to-buy-and-sell-stock.py) |
 | 208 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | Medium | tries | TrieNode Dict + End-of-Word Flag | `O(L) / O(total chars)` | Instant autocomplete, typeahead search bars, and CRM/SKU prefix lookup | [Python](./challenges/2026/12-december/0208-implement-trie-prefix-tree.py) |
 | 211 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium | tries | Trie + Recursive DFS Wildcard Branching | `O(L) avg / O(26^d * L) worst / O(total chars)` | Wildcard and fuzzy SKU/catalog/filter matching (e.g., SKU-20.-PRO) | [Python](./challenges/2026/12-december/0211-design-add-and-search-words-data-structure.py) |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | binary-search | Binary Search (Lower Bound) | `O(log n) / O(1)` | Finding the exact commit (git bisect), pipeline run, or date where bad data or bugs first started appearing in O(log n) checks | [Python](./challenges/2027/01-january/0278-first-bad-version.py) |
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | math | Integer Square Root (Odd Factor Count) | `O(1) / O(1)` | Spotting scale constraints early before writing brute-force simulations | [Python](./challenges/2026/12-december/0319-bulb-switcher.py) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | heaps | Frequency Dictionary + Min-Heap (heapq) | `O(n log k) / O(n)` | Top-K leaderboards, best-selling SKUs, and streaming event ranking | [Python](./challenges/2026/12-december/0347-top-k-frequent-elements.py) |
 | 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling/) | Medium | Difference Arrays | — | `—` | — | [Python](./challenges/2026/12-december/1094-car-pooling.py) |
