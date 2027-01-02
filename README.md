@@ -2,7 +2,7 @@
 
 Daily Python programming challenges, algorithm explanations, data structures, and practical coding exercises—with an emphasis on transferable software, analytics, and business-infrastructure patterns.
 
-**Progress:** 16 solved — **6** Easy | **8** Medium | **2** Hard
+**Progress:** 17 solved — **6** Easy | **9** Medium | **2** Hard
 
 ## Solved Challenges
 
@@ -21,6 +21,7 @@ Daily Python programming challenges, algorithm explanations, data structures, an
 | 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling/) | Medium | Difference Arrays | — | `—` | — | [Python](./challenges/2026/12-december/1094-car-pooling.py) |
 | 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | Graph Theory | — | `—` | — | [Python](./challenges/2026/12-december/1791-find-center-of-star-graph.py) |
 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | Hash Map + Frequency Counting | — | `—` | — | [Python](./challenges/2026/12-december/2053-kth-distinct-string-in-an-array.py) |
+| 2260 | [Minimum Consecutive Cards to Pick Up](https://leetcode.com/problems/minimum-consecutive-cards-to-pick-up/) | Medium | Hash Map + Sliding Window | — | `—` | — | [Python](./challenges/2027/01-january/2260-minimum-consecutive-cards-to-pick-up.py) |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | hash-maps | Hash Map of Sets (defaultdict) + Sliding Window | `O(N * M) / O(E)` | Fuzzy/OCR/leetspeak matching and messy customer/invoice text normalization | [Python](./challenges/2026/12-december/2301-match-substring-after-replacement.py) |
 | 3530 | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard | Dynamic Programming | — | `—` | — | [Python](./challenges/2026/12-december/3530-maximum-profit-from-valid-topological-order-in-dag.py) |
 | 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | hash-maps | Frequency Dictionary (Odd Count Filter) | `O(n log n) / O(n)` | Active-state tracking, feature flag toggling, and paired transaction reconciliation | [Python](./challenges/2026/12-december/3842-toggle-light-bulbs.py) |
