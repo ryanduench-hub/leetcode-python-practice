@@ -2,7 +2,7 @@
 
 Daily Python programming challenges, algorithm explanations, data structures, and practical coding exercises—with an emphasis on transferable software, analytics, and business-infrastructure patterns.
 
-**Progress:** 15 solved — **6** Easy | **7** Medium | **2** Hard
+**Progress:** 16 solved — **6** Easy | **8** Medium | **2** Hard
 
 ## Solved Challenges
 
@@ -10,6 +10,7 @@ Daily Python programming challenges, algorithm explanations, data structures, an
 | ---: | :--- | :---: | :--- | :--- | :--- | :--- | :---: |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | hash-maps | One-Pass Hash Map Complement Lookup | `O(n) / O(n)` | Accounting and payment reconciliation (matching two line items or partial payments to an exact total) | [Python](./challenges/2026/12-december/0001-two-sum.py) |
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | linked-lists | Linked List Traversal + Dummy Head + Carry Math | `O(max(m, n)) / O(max(m, n))` | Streaming arbitrary-precision numeric/ledger addition and linked-list pointer manipulation (foundation for LRU Cache) | [Python](./challenges/2026/12-december/0002-add-two-numbers.py) |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Sliding Window + Hash Map | — | `—` | — | [Python](./challenges/2027/01-january/0003-longest-substring-without-repeating-characters.py) |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | intervals | Sort by Start Time + Single-Pass Merge | `O(n log n) / O(n)` | Merging overlapping crew shifts, calendar bookings, or billing periods | [Python](./challenges/2026/12-december/0056-merge-intervals.py) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | arrays | Single-Pass Min/Max Tracking | `O(n) / O(1)` | Time-series min/max tracking, margin windows, and price alerting | [Python](./challenges/2026/12-december/0121-best-time-to-buy-and-sell-stock.py) |
 | 208 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | Medium | tries | TrieNode Dict + End-of-Word Flag | `O(L) / O(total chars)` | Instant autocomplete, typeahead search bars, and CRM/SKU prefix lookup | [Python](./challenges/2026/12-december/0208-implement-trie-prefix-tree.py) |
