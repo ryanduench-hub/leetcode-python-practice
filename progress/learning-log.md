@@ -4,6 +4,7 @@ Chronological log of completed challenges, key takeaways, and real-world paralle
 
 | Date (UTC) | Problem | Difficulty | Pattern | Key Takeaway | Solution |
 | :--- | :--- | :---: | :--- | :--- | :---: |
+| 2027-01-02 | #2260 Minimum Consecutive Cards to Pick Up | Medium | Hash Map + Sliding Window |  | [Code](../challenges/2027/01-january/2260-minimum-consecutive-cards-to-pick-up.py) |
 | 2027-01-02 | #3 Longest Substring Without Repeating Characters | Medium | Sliding Window + Hash Map |  | [Code](../challenges/2027/01-january/0003-longest-substring-without-repeating-characters.py) |
 | 2027-01-01 | #278 First Bad Version | Easy | binary-search | Constraint n <= 2^31 - 1 requires O(log n) binary search (~31 checks max). Set right = mid when bad so mid is preserved as a candidate; left = mid + 1 when good. | [Code](../challenges/2027/01-january/0278-first-bad-version.py) |
 | 2026-12-31 | #2 Add Two Numbers | Medium | linked-lists | First linked-list problem. Dummy head avoids edge-case head checks; while l1 or l2 or carry handles unequal lengths and trailing carry cleanly with // 10 and % 10. | [Code](../challenges/2026/12-december/0002-add-two-numbers.py) |
